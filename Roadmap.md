@@ -1,5 +1,6 @@
 ## Current Version - v0.2.0 .NET Core
-First version to support .NET Core 
+First version to support .NET Core
+- Discontinued support for .NET Framework
 
 ## Projected Versions
 
