@@ -1,0 +1,16 @@
+# Roadmap for Mutant
+
+## Current Version - v0.2.0 .NET Core
+First version to support .NET Core 
+
+## Projected Versions
+
+* v0.3.0 - Selective Test Deployment
+* v0.4.0 - Validation and Quick Deploy
+* v0.5.0 - Test using ApexUnit
+* v0.6.0 - Report using ReportGenerator
+* v1.0.0 - Production Deployment
+
+## Previous Versions
+
+* v0.1.0 - Comprehensive & Selective Deployments
