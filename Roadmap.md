@@ -1,5 +1,3 @@
-# Roadmap for Mutant
-
 ## Current Version - v0.2.0 .NET Core
 First version to support .NET Core 
 
