@@ -4,10 +4,10 @@ First version to support .NET Core
 
 ## Projected Versions
 
-* v0.3.0 - Selective Test Deployment
-* v0.4.0 - Validation and Quick Deploy
-* v0.5.0 - Test using ApexUnit
-* v0.6.0 - Report using ReportGenerator
+* v0.4.0 - Selective Test Deployment
+* v0.5.0 - Validation and Quick Deploy
+* v0.6.0 - Test using ApexUnit
+* v0.7.0 - Report using ReportGenerator
 * v1.0.0 - Production Deployment
 
 ## Previous Versions
